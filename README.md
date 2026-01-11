@@ -79,8 +79,6 @@ Start the client(n) - java -cp . client.ChatClient
 
 <img width="844" height="253" alt="Image" src="https://github.com/user-attachments/assets/b34a02af-26f7-4637-a2fe-7009eeb61bb0" />
 
-<img width="844" height="253" alt="Image" src="https://github.com/user-attachments/assets/22549193-2faf-4187-9423-3c27c65ef8c7" />
-
 <img width="817" height="225" alt="Image" src="https://github.com/user-attachments/assets/aa627993-40d1-4160-8b86-9000e32ad367" />
 
 <img width="825" height="252" alt="Image" src="https://github.com/user-attachments/assets/57b3464c-48b8-429f-af56-299af3e196f6" />
